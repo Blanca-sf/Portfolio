@@ -10,7 +10,7 @@ const projects = [
       "Practice interviews anywhere, on the go! PrepUp is a mobile app that prepares users to interviews in their field of study.",
     image: "/images/PrepUp.png",
     technologies: ["React Native", "Firebase", "Node.js"],
-    link: "https://prepup.ca/",
+    link: "https://github.com/shunsaku-sugita/prepup-frontend",
   },
   {
     title: "Sweetqueue",
